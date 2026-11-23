@@ -20,8 +20,6 @@ I'm a B.Tech CSE student at **Newton School of Technology, Bengaluru**, focused 
 | Project | What I'm building | Technologies |
 | --- | --- | --- |
 | [LocalMind AI](https://github.com/techmahibot/localmind-ai) | An offline chatbot powered by a local LLM, with a web interface for access over a LAN. **In development.** | React, Vite, Python, FastAPI, Ollama |
-| [BloodDonor](https://github.com/techmahibot/BloodDonor) | A React frontend for donor registration, blood requests, and finding donors by blood group and location. | React, JavaScript |
-| [Health Insurance Platform](https://github.com/techmahibot/health_insurance) | A responsive frontend for exploring and comparing health insurance plans, with policy details and FAQs. | HTML, CSS, JavaScript |
 
 ## Experience & community
 
