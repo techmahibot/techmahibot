@@ -1,90 +1,90 @@
-<div align="center">
+<img src="assets/profile-hero.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Barbie renders first, then alternates with Mahi’s ASCII portrait on the left. Profile details and GitHub stats appear on the right.">
 
-# Hi, I'm Mahi 👋
+<p align="center">
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#toolkit">Toolkit</a> ·
+  <a href="#github-activity">Activity</a> ·
+  <a href="#community">Community</a> ·
+  <a href="#connect">Connect</a>
+</p>
 
-**Frontend development · React · UI engineering**
+I'm **Mahi Singh**, a B.Tech Computer Science and Engineering student at **Newton School of Technology, Bengaluru**. I build responsive interfaces with React and TypeScript and connect them to the APIs that make them work. My projects span lab report review, offline AI, academic planning, and e-commerce.
 
-[![Explore my projects](https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
-[![Let's connect](https://img.shields.io/badge/Let's_connect-0891B2?style=for-the-badge&logoColor=white)](#lets-connect)
+## Selected projects
 
-</div>
+<a href="https://github.com/techmahibot/MediBridge">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/project-medibridge-mobile.svg">
+    <img src="assets/project-medibridge.svg" width="100%" alt="MediBridge, a solo full-stack project. Review PDF lab reports, compare readings and track medicine check-ins. Next.js, FastAPI and PostgreSQL. Open repository.">
+  </picture>
+</a>
 
-I'm a B.Tech CSE student at **Newton School of Technology, Bengaluru**, focused on building responsive web interfaces with React and JavaScript. I enjoy turning ideas into useful applications.
+I built **MediBridge** to make lab reports easier to review side by side. The app extracts readings from PDFs into an editable review, keeps the original page references, and compares saved reports by measurement and unit. It also tracks daily medicine check-ins.
 
-- 🔨 Currently building **LocalMind AI**, a locally hosted AI chatbot.
-- 🌱 Strengthening my React, full-stack development, and problem-solving skills.
-- 🤝 Open to collaborating on web applications and projects with thoughtful user interfaces.
+[Source code](https://github.com/techmahibot/MediBridge) · [Demo with fictional reports](https://medibridge-fawn-three.vercel.app/)
 
-## Featured projects
+<a href="https://github.com/techmahibot/localmind-ai">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/project-localmind-mobile.svg">
+    <img src="assets/project-localmind.svg" width="100%" alt="LocalMind AI, a team project. A local Ollama chatbot with streaming, document questions and browser access over a LAN. React, FastAPI and Ollama. Open repository.">
+  </picture>
+</a>
 
-| Project | What I'm building | Technologies |
-| --- | --- | --- |
-| [LocalMind AI](https://github.com/techmahibot/localmind-ai) | An offline chatbot powered by a local LLM, with a web interface for access over a LAN. **In development.** | React, Vite, Python, FastAPI, Ollama |
+**LocalMind AI** runs an Ollama model on a host computer and lets other devices on the same network use it through a browser. I built the FastAPI endpoints for streaming chat, document questions, summarization, and authentication, integrated Ollama, and added backend tests.
 
-## Experience & community
+[Source code](https://github.com/techmahibot/localmind-ai) · [Hosted demo](https://localmind-ai-three.vercel.app/)
 
-- **Google Student Ambassador · 2026** — Exploring Gemini tools and collaborating with fellow student ambassadors.
-- **Aayam Tech Fest Volunteer** — Helped with event coordination.
+<a href="https://github.com/techmahibot/AI_Campus_Codex">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/project-campuspilot-mobile.svg">
+    <img src="assets/project-campuspilot.svg" width="100%" alt="CampusPilot AI, a team project. A student workspace for assignments, exams and study planning. React, Express and Prisma. Open repository.">
+  </picture>
+</a>
 
-## Tech stack
+**CampusPilot AI** brings assignments, exams, timetables, and study tasks into one student workspace. I built authentication, the assignments and exams dashboard, and the planning flow that previews proposed tasks before saving them. My teammate built the timetable, attendance, calendar, and reminder features.
 
-**Frontend**
+[Source code](https://github.com/techmahibot/AI_Campus_Codex) · [Hosted demo](https://ai-campus-codex.vercel.app/)
 
-[![Frontend skills: HTML, CSS, JavaScript, React](https://skillicons.dev/icons?i=html,css,js,react&theme=dark)](https://github.com/techmahibot?tab=repositories)
+<a href="https://github.com/techmahibot/Shopify">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/project-shopkart-mobile.svg">
+    <img src="assets/project-shopkart.svg" width="100%" alt="ShopKart, a full-stack engineering lab project. Product catalogue, wishlist, cart, checkout and order history. React, Express and MongoDB. Open repository.">
+  </picture>
+</a>
 
-**Backend & databases**
+I built **ShopKart** for my Fullstack Engineering Lab, combining a searchable catalogue, saved wishlists, a cart, and order history. The Express backend calculates checkout totals from the cart and verifies Razorpay test payments before saving orders.
 
-[![Backend skills: Python, FastAPI, Node.js, Express, MongoDB](https://skillicons.dev/icons?i=python,fastapi,nodejs,express,mongodb&theme=dark)](https://github.com/techmahibot?tab=repositories)
+[Source code](https://github.com/techmahibot/Shopify) · [Demo with test checkout](https://shopify-delta-eight.vercel.app/)
 
-**Development tools**
+[Browse all repositories](https://github.com/techmahibot?tab=repositories)
 
-[![Development tools: Git, GitHub, Vite, Vercel, VS Code](https://skillicons.dev/icons?i=git,github,vite,vercel,vscode&theme=dark)](https://github.com/techmahibot?tab=repositories)
+## Toolkit
 
-**Design:** Canva
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
+  <img src="assets/toolkit.svg" width="100%" alt="Toolkit. Interfaces use React, Next.js, TypeScript, JavaScript, Vite and Tailwind CSS. APIs and data use Python, FastAPI, Node.js, Express, Prisma, PostgreSQL, SQLite and MongoDB. AI and delivery use Ollama, Gemini, LangGraph, Git, GitHub and Vercel.">
+</picture>
 
-## Currently exploring
-
-- ⚛️ Reusable React components and smoother user interactions.
-- 🎨 Responsive layouts and accessible interfaces.
-- 🔌 Connecting frontend experiences with backend APIs.
-- 🧠 Bringing locally hosted AI into a web application through LocalMind AI.
-
-<details>
-<summary><b>👩‍💻 A little more about me — in JavaScript</b></summary>
-
-```js
-const mahi = {
-  location: "Bengaluru, India",
-  studying: "B.Tech in Computer Science",
-  focus: ["Frontend Development", "UI Engineering"],
-  building: "LocalMind AI",
-  community: "Google Student Ambassador 2026",
-  happyToDiscuss: ["React", "Web interfaces", "Project ideas"],
-};
-```
-
-</details>
-
-## Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahi-manjari-singh/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahisinghparashar@gmail.com)
+I’m exploring reusable React components, accessible responsive layouts, and how to bring local AI into everyday web apps.
 
 ## GitHub activity
 
-<details>
-<summary><b>📊 Expand my GitHub stats</b></summary>
+<a href="https://github.com/techmahibot?tab=overview">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
+    <img src="assets/activity.svg" width="100%" alt="GitHub snapshot through 12 December 2026. 177 contributions across 34 active days, with 19 public repositories excluding forks. A chart shows the latest 20 weeks and repository counts by primary language. Open GitHub profile.">
+  </picture>
+</a>
 
-[![Mahi's GitHub stats](https://github-readme-stats.shion.dev/api?username=techmahibot&theme=dark&hide_border=true&include_all_commits=true&count_private=false&show_icons=true)](https://github.com/techmahibot?tab=repositories)
+<sub>Snapshot through 12 December 2026. Repository languages count public, non-fork repositories with a primary language.</sub>
 
-</details>
+## Community
 
----
+- **Google Student Ambassador · 2026** — Exploring Gemini tools and collaborating with fellow student ambassadors.
+- **Aayam Tech Fest volunteer** — Helped coordinate festival events.
 
-<div align="center">
+## Connect
 
-**Have an idea with a great interface waiting to happen? Let's build it. ✨**
+I’m open to collaborating on React interfaces, full-stack web apps, and projects that run AI locally.
 
-[Explore my repositories →](https://github.com/techmahibot?tab=repositories)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/mahi-manjari-singh/) · [Email](mailto:mahisinghparashar@gmail.com) · [GitHub](https://github.com/techmahibot)
