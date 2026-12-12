@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="242" viewBox="0 0 760 242" role="img" aria-labelledby="title desc">
+  <title id="title">Moonlight cactus run</title>
+  <desc id="desc">A mirrored silver pixel dinosaur wearing a pink satin bow jumps over luminous cacti in a purple night sky.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0d0719"/>
+      <stop offset=".7" stop-color="#251037"/>
+      <stop offset="1" stop-color="#3b174e"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1=".25" x2="1" y2=".7">
+      <stop stop-color="#8c86a0"/><stop offset=".22" stop-color="#eee8f5"/>
+      <stop offset=".39" stop-color="#a49db4"/><stop offset=".53" stop-color="#fafaff"/>
+      <stop offset=".77" stop-color="#aaa2b9"/><stop offset="1" stop-color="#e9e0f3"/>
+    </linearGradient>
+    <pattern id="tiles" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#fff" opacity=".35" d="M0 1h1v1H0zM2 0h1v1H2zM1 3h1v1H1zM3 2h1v1H3z"/>
+      <path fill="#29223d" opacity=".18" d="M1 1h1v1H1zM3 0h1v1H3zM0 3h1v1H0z"/>
+      <path stroke="#60536e" stroke-width=".045" d="M0 0h4M0 1h4M0 2h4M0 3h4M0 0v4M1 0v4M2 0v4M3 0v4"/>
+      <path stroke="#fff" stroke-width=".045" opacity=".8" d="M0 .08h4M0 1.08h4M0 2.08h4M0 3.08h4M.08 0v4M1.08 0v4M2.08 0v4M3.08 0v4"/>
+    </pattern>
+    <linearGradient id="satin" x2=".32" y2="1">
+      <stop stop-color="#ffbdea"/><stop offset=".25" stop-color="#f24ead"/>
+      <stop offset=".54" stop-color="#ff94db"/><stop offset=".78" stop-color="#ca267d"/>
+      <stop offset="1" stop-color="#74124e"/>
+    </linearGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#81d8ec"/><stop offset=".48" stop-color="#f3ffff"/><stop offset="1" stop-color="#82e6df"/>
+    </linearGradient>
+    <filter id="halo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="760" height="242" rx="14"/></clipPath>
+    <path id="spark" d="M0-12 1.2-1.2 10 0 1.2 1.2 0 12-1.2 1.2-10 0-1.2-1.2Z" fill="white"/>
+    <path id="cloud" d="M0 20h6v-5h14v-5h6V4h6V0h17v5h6v6h12v4h7v5h5v3H0z"/>
+    <path id="body" d="M11 1h8v1h1v1h1v3h-1v1h-5v1h4v1h-6v3h2v2h-1v-1h-2v2h-1v1h-1v1H5v-1H4v-1H3v-1H1v-1H0V9h1v2h2v1h2v1h2v-1h1v-1h1v-1h1V3h1Z"/>
+    <path id="legs-a" d="M5 16h3v2H7v1h1v1H5zM10 15h2v3h2v1h-3v-1h-1z"/>
+    <path id="legs-b" d="M5 16h3v2H6v1H3v-1h2zM10 15h2v4h2v1h-4z"/>
+    <g id="cactus">
+      <path fill="url(#ice)" stroke="#d5fff9" stroke-width="1.2" d="M-4 0v-14h-8v-3h-4v-17h5v13h7v-22h2v-3h5v3h2v19h6v-12h5v16h-4v3H5V0Z"/>
+      <path stroke="#4b759f" stroke-width=".8" opacity=".65" d="M-4-38h9m-9 6h9m-9 6h9m-9 6h9m-9 6h9m-9 6h9M-16-28h5m-5 5h5m22-6h5m-5 5h5"/>
+    </g>
+    <g id="track">
+      <path stroke="#efa5ff" stroke-width="2.5" d="M0 211h41m11 0h63m8 0h28m14 0h74m20 0h12m6 0h63m13 0h47"/>
+      <path stroke="#d081ec" stroke-width="2" d="M31 201h9m6-5h10m12 8h4m101 14h12m50-16h5m8-4h7m53 21h6"/>
+      <use href="#cactus" x="363" y="210"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .terrain { animation: run 2.1s linear infinite; }
+        .dino { animation: jump 2.1s linear infinite; }
+        .near { animation: stride .3s step-end infinite; }
+        .far { animation: stride .3s step-end -.15s infinite; }
+        .glints { animation: glimmer 2.1s ease-in-out infinite; }
+        .clouds { animation: drift 18s linear infinite; }
+      }
+      @keyframes run { to { transform: translateX(-400px); } }
+      @keyframes drift { to { transform: translateX(-760px); } }
+      @keyframes jump {
+        0%, 27% { transform: translateY(0); animation-timing-function: cubic-bezier(.33,.67,.67,1); }
+        50% { transform: translateY(-78px); animation-timing-function: cubic-bezier(.33,0,.67,.33); }
+        73%, 100% { transform: translateY(0); }
+      }
+      @keyframes stride { 0% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes glimmer { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    </style>
+    <g id="skyline" fill="none" stroke="#e7a0f7" stroke-width="2.5">
+      <use href="#cloud" x="31" y="69"/>
+      <use href="#cloud" x="377" y="45"/>
+      <use href="#cloud" x="571" y="100"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="760" height="242" fill="url(#sky)"/>
+    <g filter="url(#halo)">
+      <path d="M660 35h10V25h10v-5h25v5h10v10h5v24h-5v9h-10v5h-26v-5h-9V58h-5V35Z" fill="none" stroke="#eeacff" stroke-width="2.5"/>
+      <g class="clouds"><use href="#skyline"/><use href="#skyline" x="760"/></g>
+      <g class="glints">
+        <use href="#spark" x="288" y="40"/><use href="#spark" x="520" y="85"/>
+        <use href="#spark" x="54" y="148"/><use href="#spark" x="637" y="164"/>
+      </g>
+    </g>
+    <path fill="#f0c9ff" d="M23 29h3v3h-3zm97 11h2v2h-2zm112 60h3v3h-3zm83 38h3v3h-3zm49-108h2v2h-2zm62 82h3v3h-3zm115-90h3v3h-3zm73 25h2v2h-2zm114 95h3v3h-3z"/>
+    <g class="terrain" filter="url(#halo)">
+      <use href="#track"/><use href="#track" x="400"/><use href="#track" x="800"/>
+    </g>
+    <g class="dino">
+      <g transform="translate(111 111) scale(5)" stroke="#ffc2fc" stroke-width=".22">
+        <g class="near"><use href="#legs-a" fill="url(#chrome)"/><use href="#legs-a" fill="url(#tiles)"/></g>
+        <g class="far" opacity="0"><use href="#legs-b" fill="url(#chrome)"/><use href="#legs-b" fill="url(#tiles)"/></g>
+        <use href="#body" fill="url(#chrome)"/>
+        <use href="#body" fill="url(#tiles)"/>
+        <rect x="15" y="4" width="1.25" height="1.25" fill="#100919" stroke="#fff"/>
+      </g>
+      <g transform="translate(166 117) rotate(-16)" stroke="#ffc3f1" stroke-width="1">
+        <path d="M-3 1Q-11 12-24 14l9 3 2 8L2 4Z" fill="url(#satin)"/>
+        <path d="M0 0Q-13-13-24-10Q-28-6-25 7Q-20 13 0 3ZM2 0Q15-16 23-10Q29-5 25 8Q16 12 2 3Z" fill="url(#satin)"/>
+        <path d="M-24 6Q-19 2-4 2Q-18 11-24 6M6 2Q20 2 25 7Q17 9 6 2" fill="#951456" stroke="#ff8bd3"/>
+        <rect x="-5" y="-5" width="11" height="11" rx="3" fill="url(#satin)"/>
+      </g>
+      <g class="glints" filter="url(#halo)"><use href="#spark" x="205" y="128"/><use href="#spark" x="143" y="182"/></g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="759" height="241" rx="14" fill="none" stroke="#674579"/>
+</svg>
