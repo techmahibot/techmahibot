@@ -72,4 +72,4 @@
   <sub>Alfred, Lord Tennyson · <a href="https://www.gutenberg.org/cache/epub/8601/pg8601-images.html">Ulysses</a></sub>
 </p>
 
-<img src="assets/dino-run.svg" width="100%" alt="A silver pixel dinosaur wearing a pink bow runs beneath a starry purple sky and jumps over glowing mint cacti.">
+<img src="assets/dino-run.svg" width="100%" alt="A silver disco-tile dinosaur in a pink pixel bow runs beneath a purple night sky and leaps over glowing silver cacti.">
