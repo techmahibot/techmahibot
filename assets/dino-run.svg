@@ -17,6 +17,11 @@
     <clipPath id="cloud"><rect x="249" y="297" width="247" height="128"/></clipPath>
     <clipPath id="moon"><rect x="1025" y="200" width="250" height="179"/></clipPath>
     <clipPath id="star"><rect x="870" y="133" width="124" height="118"/></clipPath>
+    <!-- Fade the black matte and outer glow while keeping the bright tiles opaque. -->
+    <filter id="dino-opacity" filterUnits="userSpaceOnUse" x="108" y="94" width="126" height="124" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  .299 .587 .114 0 0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="5" intercept="-.04"/></feComponentTransfer>
+    </filter>
     <g id="cloud-tile">
       <g transform="translate(24 61) scale(.37) translate(-249 -297)" clip-path="url(#cloud)"><use href="#artwork"/></g>
       <g transform="translate(438 36) scale(.24) translate(-249 -297)" clip-path="url(#cloud)"><use href="#artwork"/></g>
@@ -30,11 +35,11 @@
     <style>
       .art-layer { mix-blend-mode: screen; }
       @media (prefers-reduced-motion: no-preference) {
-        .terrain { animation: scroll-track 2.4s linear infinite; }
+        .terrain { animation: scroll-track 1.6s linear infinite; }
         .clouds { animation: scroll-clouds 20s linear infinite; }
-        .dino { animation: jump 2.4s linear infinite; }
-        .near, .far { animation: stride .48s ease-in-out infinite; }
-        .far { animation-delay: -.24s; }
+        .dino { animation: jump 1.6s linear infinite; }
+        .near, .far { animation: stride .32s ease-in-out infinite; }
+        .far { animation-delay: -.16s; }
         .stars { animation: glimmer 4.8s ease-in-out infinite; }
       }
       @keyframes scroll-track { to { transform: translateX(-400px); } }
@@ -45,8 +50,8 @@
         75%, 100% { transform: translateY(0); }
       }
       @keyframes stride {
-        0%, 100% { transform: rotate(-13deg); }
-        50% { transform: translateY(-4px) rotate(13deg); }
+        0%, 12%, 100% { transform: scaleY(1); }
+        50%, 62% { transform: scaleY(.56); }
       }
       @keyframes glimmer { 0%, 100% { opacity: .6; } 50% { opacity: 1; } }
     </style>
@@ -64,8 +69,8 @@
       </g>
     </g>
     <g class="art-layer terrain"><use href="#track-tile"/><use href="#track-tile" x="400"/><use href="#track-tile" x="800"/></g>
-    <g class="art-layer dino">
-      <g transform="translate(109 211) scale(.238) translate(-449 -786)">
+    <g class="dino" filter="url(#dino-opacity)">
+      <g transform="translate(124 211) scale(.153) translate(-449 -786)">
         <g transform="translate(690 718)">
           <g class="far"><g transform="translate(-690 -718)" clip-path="url(#far-foot)"><use href="#artwork"/></g></g>
         </g>
