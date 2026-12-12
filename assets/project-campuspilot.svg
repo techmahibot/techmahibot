@@ -1,42 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="151" viewBox="0 0 760 151" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="164" viewBox="0 0 374 164" role="img" aria-labelledby="title description">
   <title id="title">CampusPilot AI</title>
-  <desc id="description">ACADEMIC TOOLS &amp; AI PLANNING. React · Express · Prisma. Deadlines to Preview to Study tasks.</desc>
+  <desc id="description">CampusPilot AI, a team project. Built authentication, academic tools and the study-task planning workflow. React, Express and Prisma. Open repository.</desc>
   <defs>
-    <linearGradient id="panel" x2="1" y2="1">
-      <stop stop-color="#171122"/>
-      <stop offset="1" stop-color="#100e17"/>
-    </linearGradient>
-    <linearGradient id="accent" x2="1" y2="1">
-      <stop stop-color="#ebc2ff"/>
-      <stop offset=".48" stop-color="#cda5ff"/>
-      <stop offset="1" stop-color="#a58aff"/>
-    </linearGradient>
-    <linearGradient id="edge" x2="1" y2="1">
-      <stop stop-color="#be92ed"/>
-      <stop offset="1" stop-color="#7d63bd"/>
-    </linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#21162e"/><stop offset="1" stop-color="#182522"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#416E4F"/><stop offset="1" stop-color="#463952"/></linearGradient>
     <style>
-      text { font-family: Consolas, "Liberation Mono", monospace; fill: #ede6f7; }
-      .accent { fill: url(#accent); }
-      .muted { fill: #c0afce; }
-      .small { font-size: 13px; letter-spacing: .3px; }
-      .strong { font-weight: 700; }
-      .rule { fill: none; stroke: #4c3a60; }
-      .node { fill: #1f172e; stroke: #694f8c; }
+      text { font-family: Consolas, "Liberation Mono", monospace; fill: #eef2f7; }
+      .secondary { fill: #c0c8d4; }
     </style>
   </defs>
-  <rect x="1" y="1" width="758" height="149" rx="14" fill="url(#panel)" stroke="url(#edge)"/>
-  <text x="24" y="36" class="accent small strong">ACADEMIC TOOLS &amp; AI PLANNING</text>
-  <text x="24" y="83" class="accent strong" font-size="36">CampusPilot AI</text>
-  <text x="25" y="119" class="muted" font-size="16">React · Express · Prisma</text>
-  <text x="726" y="36" text-anchor="end" class="muted small">SOURCE ↗</text>
-  <g>
-    <path d="M489 91H498m104 0h9" class="rule" stroke-width="2"/>
-    <rect x="385" y="72" width="104" height="38" rx="6" class="node"/>
-    <text x="437" y="96" text-anchor="middle" font-size="12.5">Deadlines</text>
-    <rect x="498" y="72" width="104" height="38" rx="6" class="node"/>
-    <text x="550" y="96" text-anchor="middle" font-size="12.5">Preview</text>
-    <rect x="611" y="72" width="104" height="38" rx="6" class="node"/>
-    <text x="663" y="96" text-anchor="middle" font-size="12.5">Study tasks</text>
+  <rect x="1" y="1" width="372" height="162" rx="12" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="17" y="23" width="86" height="86" rx="9" fill="#203428" stroke="#416E4F"/>
+  <g transform="translate(25 31) scale(5)" shape-rendering="crispEdges" aria-hidden="true">
+    <path fill="#416E4F" d="M3 4h8v1h-8z M3 6h8v1h-8z M3 7h1v1h-1z M6 7h1v1h-1z M9 7h2v1h-2z M3 8h1v1h-1z M6 8h2v1h-2z M9 8h2v1h-2z M3 9h4v1h-4z M8 9h1v1h-1z M10 9h1v1h-1z M3 10h1v1h-1z M6 10h2v1h-2z M10 10h1v1h-1z M3 11h8v1h-8z"/>
+    <path fill="#75AC62" d="M2 3h10v1h-10z M2 4h1v1h-1z M11 4h1v1h-1z M2 5h10v1h-10z M2 6h1v1h-1z M11 6h1v1h-1z M2 7h1v1h-1z M11 7h1v1h-1z M2 8h1v1h-1z M11 8h1v1h-1z M2 9h1v1h-1z M11 9h1v1h-1z M2 10h1v1h-1z M11 10h1v1h-1z M2 11h1v1h-1z M11 11h1v1h-1z M2 12h10v1h-10z"/>
+    <path fill="#ECFFD5" d="M4 1h2v1h-2z M8 1h2v1h-2z M4 2h2v1h-2z M8 2h2v1h-2z M4 7h2v1h-2z M7 7h2v1h-2z M4 8h2v1h-2z M8 8h1v1h-1z M7 9h1v1h-1z M9 9h1v1h-1z M4 10h2v1h-2z M8 10h2v1h-2z"/>
   </g>
+  <path d="M346 18h9v9m0-9-10 10" fill="none" stroke="#b4bfce" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="118" y="41" font-weight="700" font-size="23">CampusPilot AI</text>
+  <text x="118" y="65" class="secondary" font-size="14">Plan study tasks around</text>
+  <text x="118" y="85" class="secondary" font-size="14">assignments and exams.</text>
+  <path d="M18 122H356" fill="none" stroke="#4a3c57"/>
+  <rect x="19" y="136" width="7" height="7" rx="1" fill="#B7E78D"/>
+  <text x="32" y="144" class="secondary" font-size="13">React · Express · Prisma</text>
+  <text x="354" y="144" text-anchor="end" class="secondary" font-size="10.5">ACADEMIC PLANNING</text>
 </svg>
