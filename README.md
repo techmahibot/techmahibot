@@ -66,10 +66,9 @@
   <img src="assets/commit-history.svg" width="100%" alt="94 public commits across 16 days from October 1 through December 13, 2026. Brighter silver blocks indicate more commits.">
 </a>
 
-<p align="center">
+<h2 align="center">
   <em>“To follow knowledge, like a sinking star,<br>
-  Beyond the utmost bound of human thought.”</em><br>
-  <sub>Alfred, Lord Tennyson · <a href="https://www.gutenberg.org/cache/epub/8601/pg8601-images.html">Ulysses</a></sub>
-</p>
+  Beyond the utmost bound of human thought.”</em>
+</h2>
 
 <img src="assets/dino-run.svg" width="100%" alt="A silver disco-tile dinosaur in a pink pixel bow runs beneath a purple night sky and leaps over glowing silver cacti.">
