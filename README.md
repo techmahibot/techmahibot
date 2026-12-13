@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
-  <img src="assets/about.svg" width="100%" alt="About Mahi Singh, B.Tech CSE student at Newton School of Technology in Bengaluru. I like untangling the hard parts until the next click feels obvious. Public GitHub snapshot from 12 December 2026: 177 contributions, 34 active days, 19 owned public repositories and a six-day best streak.">
+  <img src="assets/about.svg" width="100%" alt="About Mahi M Singh, B.Tech CSE student at Newton School of Technology in Bengaluru. I like untangling the hard parts until the next click feels obvious. Public GitHub snapshot from 12 December 2026: 177 contributions, 34 active days, 19 owned public repositories and a six-day best streak.">
 </picture>
 
 <p align="center">
