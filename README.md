@@ -1,4 +1,4 @@
-<img src="assets/profile-hero.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Barbie is fully visible on load, then alternates with Mahi’s ASCII portrait on the left. Profile details and GitHub stats appear on the right.">
+<img src="assets/profile-hero.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Barbie and Mahi’s ASCII portrait alternate line by line, one character at a time.">
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
