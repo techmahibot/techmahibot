@@ -1,5 +1,6 @@
 import {readFileSync, writeFileSync, readdirSync, unlinkSync} from 'node:fs'
 import {createHash} from 'node:crypto'
+import {button} from './buttons.mjs'
 import {snapshot, shift, date} from './github.mjs'
 
 const projects = [
@@ -80,9 +81,10 @@ const cards = projects.map(([name,id,title,color,stack,story]) => {
       text(w-22,y+57,latest.sha.slice(0,7),13,color,'end')
     ],color)
   }
-  const links = [`[Latest commit](${latest.html_url})`]
-  if (homepage && /^https:\/\//.test(homepage)) links.unshift(`[${title} demo](<${new URL(homepage).href}>)`)
-  return picture('project-'+id,alt,html_url)+'\n\n'+links.join(' · ')
+  const links = [button(files,id+'-repo','Repository',html_url,'github')]
+  if (homepage && /^https:\/\//.test(homepage)) links.push(button(files,id+'-demo','Live demo',new URL(homepage).href))
+  links.push(button(files,id+'-commit','Latest commit',latest.html_url,'code'))
+  return picture('project-'+id,alt,html_url)+'\n\n<p>\n'+links.join('\n')+'\n</p>'
 })
 
 const languages = new Map()
@@ -141,9 +143,21 @@ function section(from,to,body) {
   if (a<0 || b<0) throw Error('Missing README section '+from)
   readme = readme.slice(0,a)+from+'\n\n'+body+'\n\n'+readme.slice(b)
 }
-section('## Selected projects','[Browse all repositories]',cards.join('\n\n'))
-section('## GitHub activity','## Community',picture('activity',activity,user.html_url+'?tab=overview'))
-section('## Commit history','<h2',picture('commit-history',history,'https://github.com/search?q='+encodeURIComponent(query)+'&type=commits'))
+readme = readme.replace(/## Community\n[\s\S]*?(?=## Connect)/, '')
+  .replace(/## Commit history\n[\s\S]*?(?=<h2)/, '')
+const navigation = [
+  ['projects','Projects','#selected-projects'], ['toolkit','Toolkit','#toolkit'],
+  ['activity','Activity','#github-activity'], ['connect','Connect','#connect']
+].map(([id,label,href]) => button(files,'nav-'+id,label,href)).join('\n')
+readme = readme.replace(/<p align="center">[\s\S]*?<\/p>/, '<p align="center">\n'+navigation+'\n</p>')
+section('## Selected projects','## Toolkit',cards.join('\n\n')+'\n\n'+
+  button(files,'all-repos','All repositories','https://github.com/techmahibot?tab=repositories','github'))
+section('## GitHub activity','## Connect',picture('activity',activity,user.html_url+'?tab=overview'))
+section('## Connect','<h2','<p align="center">\n'+[
+  button(files,'linkedin','LinkedIn','https://www.linkedin.com/in/mahi-manjari-singh/','linkedin'),
+  button(files,'github','GitHub','https://github.com/techmahibot','github'),
+  button(files,'email','Email','mailto:mahisinghparashar@gmail.com','email')
+].join('\n')+'\n</p>')
 // Give each hero version its own URL so browsers cannot reuse an older animation.
 const heroContent = files.get(hero)
 const heroHash = createHash('sha256').update(heroContent).digest('hex').slice(0,16)
