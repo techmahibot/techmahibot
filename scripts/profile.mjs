@@ -32,10 +32,11 @@ const rect = (x,y,w,h,color) => `<rect x="${x}" y="${y}" width="${w}" height="${
 const lavender = '#d6b2ff', muted = '#c5bbd5'
 const files = new Map()
 function panel(id,w,h,title,body,accent=lavender) {
-  files.set('assets/'+id+'.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Consolas, Liberation Mono, monospace">
+  files.set('assets/'+id+'.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial, Helvetica, sans-serif">
   <title>${esc(title)}</title>
-  <defs><linearGradient id="border" x2="1" y2="1"><stop stop-color="#be92ed"/><stop offset="1" stop-color="#7d63bd"/></linearGradient></defs>
-  <rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14" fill="#100e17" stroke="url(#border)"/>
+  <defs><linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ebc2ff"/><stop offset=".48" stop-color="#cda5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
+  <rect width="${w}" height="${h}" rx="12" fill="#121416"/>
+  <rect width="5" height="${h}" fill="url(#accent)"/>
   ${body.join('\n  ')}
 </svg>\n`)
 }
