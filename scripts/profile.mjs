@@ -1,6 +1,7 @@
 import {readFileSync, writeFileSync, readdirSync, unlinkSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {button} from './buttons.mjs'
+import {projectCard} from './project-card.mjs'
 import {snapshot, shift, date} from './github.mjs'
 
 const projects = [
@@ -61,30 +62,15 @@ function wrap(paragraph, limit) {
 function picture(id,alt,href) {
   return `<a href="${esc(href)}"><picture><source media="(max-width: 600px)" srcset="assets/${id}-mobile.svg"><img src="assets/${id}.svg" width="100%" alt="${esc(alt)}"></picture></a>`
 }
-const cards = projects.map(([name,id,title,color,stack,story]) => {
+const cards = projects.map(([name,id,title,color,stack,story], projectIndex) => {
   const repo = data.projects.find(p => p.name === name)
-  const {latest,homepage,html_url} = repo
-  const updated = date(latest.commit.committer.date)
+  const {html_url} = repo
   const alt = title+'. '+story+' '+stack+'. Open repository.'
   for (const mobile of [false,true]) {
-    const w = mobile ? 380 : 760, x = mobile ? 20 : 144
-    const lines = wrap(story,mobile ? 36 : 62)
-    const y = (mobile ? 107 : 85) + lines.length*22
-    panel('project-'+id+(mobile?'-mobile':''),w,y+84,alt,[
-      `<g transform="${mobile?'translate(7 3) scale(.6)':'translate(0 4)'}">${read('scripts/'+id+'.svg')}</g>`,
-      text(mobile?92:x,50,title,mobile?22:28,'#fff','start',700),
-      text(w-22,45,'↗',22,color,'end'),
-      ...lines.map((line,i)=>text(x,(mobile?106:84)+22*i,line,15)),
-      rect(x,y+1,w-x-22,1,'#58446b'),
-      text(x,y+28,stack,14,color),
-      text(x,y+57,'Latest commit · '+updated,13,muted),
-      text(w-22,y+57,latest.sha.slice(0,7),13,color,'end')
-    ],color)
+    files.set('assets/project-'+id+(mobile?'-mobile':'')+'.svg',
+      projectCard(id,title,stack,projectIndex+1,mobile))
   }
-  const links = [button(files,id+'-repo','Repository',html_url,'github')]
-  if (homepage && /^https:\/\//.test(homepage)) links.push(button(files,id+'-demo','Live demo',new URL(homepage).href))
-  links.push(button(files,id+'-commit','Latest commit',latest.html_url,'code'))
-  return picture('project-'+id,alt,html_url)+'\n\n<p>\n'+links.join('\n')+'\n</p>'
+  return picture('project-'+id,alt,html_url)+'\n\n**'+title+'** · '+story+'\n\n<br>'
 })
 
 const languages = new Map()

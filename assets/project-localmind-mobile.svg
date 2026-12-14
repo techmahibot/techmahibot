@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="323" viewBox="0 0 380 323" font-family="Consolas, Liberation Mono, monospace">
-  <title>LocalMind AI. One computer runs the model for everyone on the local network. I built the APIs that stream replies and let people ask questions about their files without sending them to a cloud service. React · FastAPI · Ollama. Open repository.</title>
-  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#291b39"/><stop offset="1" stop-color="#120f1f"/></linearGradient></defs>
-  <rect x="1" y="1" width="378" height="321" rx="14" fill="url(#panel)" stroke="#8fbeff" stroke-opacity=".5"/>
-  <g transform="translate(7 3) scale(.6)"><svg xmlns="http://www.w3.org/2000/svg" width="144" height="144">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="354" viewBox="0 0 380 354">
+  <title>LocalMind AI — A local model. A shared conversation. Streaming chat and document questions, powered by Ollama on a local network. Open repository.</title>
+  <defs><linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ebc2ff"/><stop offset=".48" stop-color="#cda5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
+  <rect width="380" height="354" rx="12" fill="#121416"/>
+  <rect width="5" height="354" fill="url(#accent)"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="35" font-size="12" fill="url(#accent)" >BUILD NOTE / 02</text>
+    <text x="22" y="324" font-size="12" fill="url(#accent)" >OPEN REPOSITORY ↗</text>
+    <text x="22" y="294" font-size="11" fill="#aeb0b9" >React / FastAPI / Ollama</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="22" y="83" font-size="29" fill="#f0eee8" font-weight="700">LocalMind AI</text>
+
+    <text x="22" y="208" font-size="14" fill="#efeee9" >Streaming chat and document questions,</text>
+    <text x="22" y="234" font-size="14" fill="#efeee9" >powered by Ollama on a local network.</text>
+  </g>
+  <text x="22" y="169" font-size="15" fill="#adafb8" font-family="Georgia, serif" font-style="italic">A local model. A shared conversation.</text>
+  <g transform="translate(241 37) scale(.87)">
   <rect x="22" y="24" width="98" height="98" rx="9" fill="#1A264D" stroke="#394E9F"/>
   <g transform="translate(29 31) scale(6)" shape-rendering="crispEdges" aria-hidden="true">
     <path fill="#394E9F" d="M4 1h1v1h-1z M9 1h1v1h-1z M2 4h10v1h-10z M2 5h1v1h-1z M5 5h1v1h-1z M7 5h5v1h-5z M2 6h2v1h-2z M6 6h1v1h-1z M8 6h4v1h-4z M2 7h1v1h-1z M5 7h1v1h-1z M10 7h2v1h-2z M2 8h10v1h-10z M6 10h1v1h-1z M5 11h1v1h-1z"/>
     <path fill="#577FD4" d="M3 2h1v1h-1z M10 2h1v1h-1z M2 3h10v1h-10z M1 4h1v1h-1z M12 4h1v1h-1z M1 5h1v1h-1z M6 5h1v1h-1z M12 5h1v1h-1z M1 6h1v1h-1z M5 6h1v1h-1z M7 6h1v1h-1z M12 6h1v1h-1z M1 7h1v1h-1z M6 7h1v1h-1z M12 7h1v1h-1z M1 8h1v1h-1z M12 8h1v1h-1z M2 9h10v1h-10z M4 10h1v1h-1z M7 10h1v1h-1z M3 11h1v1h-1z M6 11h1v1h-1z M3 12h3v1h-3z"/>
     <path fill="#DBEDFF" d="M3 5h2v1h-2z M4 6h1v1h-1z M3 7h2v1h-2z M7 7h3v1h-3z M5 10h1v1h-1z M4 11h1v1h-1z"/>
   </g>
-</svg>
+
 </g>
-  <text x="92" y="50" font-size="22" fill="#fff" text-anchor="start" font-weight="700">LocalMind AI</text>
-  <text x="358" y="45" font-size="22" fill="#8fbeff" text-anchor="end" font-weight="400">↗</text>
-  <text x="20" y="106" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">One computer runs the model for</text>
-  <text x="20" y="128" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">everyone on the local network. I</text>
-  <text x="20" y="150" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">built the APIs that stream replies</text>
-  <text x="20" y="172" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">and let people ask questions about</text>
-  <text x="20" y="194" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">their files without sending them to</text>
-  <text x="20" y="216" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">a cloud service.</text>
-  <rect x="20" y="240" width="338" height="1" rx="3" fill="#58446b"/>
-  <text x="20" y="267" font-size="14" fill="#8fbeff" text-anchor="start" font-weight="400">React · FastAPI · Ollama</text>
-  <text x="20" y="296" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Latest commit · 2026-11-30</text>
-  <text x="358" y="296" font-size="13" fill="#8fbeff" text-anchor="end" font-weight="400">312d90a</text>
 </svg>
