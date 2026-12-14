@@ -37,7 +37,7 @@
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 216 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 217 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
 
 ## Community
 
