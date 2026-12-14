@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="132" height="44" viewBox="0 0 132 44">
   <title>Projects</title>
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#39234d"/><stop offset="1" stop-color="#191329"/></linearGradient><linearGradient id="edge"><stop stop-color="#efc5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111113"/><stop offset="1" stop-color="#030304"/></linearGradient><linearGradient id="edge"><stop stop-color="#efc5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
   <rect x="1" y="1" width="130" height="42" rx="10" fill="url(#bg)" stroke="url(#edge)"/>
   <g transform="translate(14 11) scale(.9)" fill="#e7c8ff" color="#e7c8ff"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></g></g>
   <text x="48" y="27" font-family="Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#f4e9ff">Projects</text>
