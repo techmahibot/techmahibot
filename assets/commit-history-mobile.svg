@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="320" viewBox="0 0 380 320" font-family="Arial, Helvetica, sans-serif">
-  <title>141 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits.</title>
+  <title>143 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits.</title>
   <defs><linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ebc2ff"/><stop offset=".48" stop-color="#cda5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
   <rect width="380" height="320" rx="12" fill="#121416"/>
   <rect width="5" height="320" fill="url(#accent)"/>
-  <text x="22" y="36" font-size="20" fill="#d6b2ff" text-anchor="start" font-weight="700">141 public commits</text>
+  <text x="22" y="36" font-size="20" fill="#d6b2ff" text-anchor="start" font-weight="700">143 public commits</text>
   <text x="22" y="61" font-size="14" fill="#c5bbd5" text-anchor="start" font-weight="400">2026-09-22 to 2026-12-14</text>
   <rect x="24" y="84" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="24" y="112" width="23" height="23" rx="3" fill="#3a304c"/>
@@ -26,7 +26,7 @@
   <rect x="80" y="196" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="80" y="224" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="80" y="252" width="23" height="23" rx="3" fill="#3a304c"/>
-  <rect x="108" y="84" width="23" height="23" rx="3" fill="rgb(167,171,175)"/>
+  <rect x="108" y="84" width="23" height="23" rx="3" fill="rgb(166,170,174)"/>
   <rect x="108" y="112" width="23" height="23" rx="3" fill="rgb(175,179,183)"/>
   <rect x="108" y="140" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="108" y="168" width="23" height="23" rx="3" fill="#3a304c"/>
@@ -55,16 +55,16 @@
   <rect x="192" y="224" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="192" y="252" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="220" y="84" width="23" height="23" rx="3" fill="#3a304c"/>
-  <rect x="220" y="112" width="23" height="23" rx="3" fill="rgb(167,171,175)"/>
+  <rect x="220" y="112" width="23" height="23" rx="3" fill="rgb(166,170,174)"/>
   <rect x="220" y="140" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="220" y="168" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="220" y="196" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="220" y="224" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="220" y="252" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="248" y="84" width="23" height="23" rx="3" fill="rgb(171,175,179)"/>
-  <rect x="248" y="112" width="23" height="23" rx="3" fill="rgb(189,193,197)"/>
+  <rect x="248" y="112" width="23" height="23" rx="3" fill="rgb(187,191,195)"/>
   <rect x="248" y="140" width="23" height="23" rx="3" fill="#3a304c"/>
-  <rect x="248" y="168" width="23" height="23" rx="3" fill="rgb(201,205,209)"/>
+  <rect x="248" y="168" width="23" height="23" rx="3" fill="rgb(200,204,208)"/>
   <rect x="248" y="196" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="248" y="224" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="248" y="252" width="23" height="23" rx="3" fill="rgb(154,158,162)"/>
@@ -75,8 +75,8 @@
   <rect x="276" y="196" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="276" y="224" width="23" height="23" rx="3" fill="rgb(154,158,162)"/>
   <rect x="276" y="252" width="23" height="23" rx="3" fill="rgb(175,179,183)"/>
-  <rect x="304" y="84" width="23" height="23" rx="3" fill="rgb(191,195,199)"/>
-  <rect x="304" y="112" width="23" height="23" rx="3" fill="rgb(210,214,218)"/>
+  <rect x="304" y="84" width="23" height="23" rx="3" fill="rgb(190,194,198)"/>
+  <rect x="304" y="112" width="23" height="23" rx="3" fill="rgb(208,212,216)"/>
   <rect x="304" y="140" width="23" height="23" rx="3" fill="rgb(171,175,179)"/>
   <rect x="304" y="168" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="304" y="196" width="23" height="23" rx="3" fill="#3a304c"/>
@@ -86,7 +86,7 @@
   <rect x="332" y="112" width="23" height="23" rx="3" fill="#3a304c"/>
   <rect x="332" y="140" width="23" height="23" rx="3" fill="rgb(161,165,169)"/>
   <rect x="332" y="168" width="23" height="23" rx="3" fill="rgb(161,165,169)"/>
-  <rect x="332" y="196" width="23" height="23" rx="3" fill="rgb(208,212,216)"/>
+  <rect x="332" y="196" width="23" height="23" rx="3" fill="rgb(206,210,214)"/>
   <rect x="332" y="224" width="23" height="23" rx="3" fill="rgb(161,165,169)"/>
   <rect x="332" y="252" width="23" height="23" rx="3" fill="rgb(247,251,255)"/>
   <text x="24" y="296" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Older</text>
