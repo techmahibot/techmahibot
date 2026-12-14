@@ -1,4 +1,5 @@
-import {readFileSync, writeFileSync} from 'node:fs'
+import {readFileSync, writeFileSync, readdirSync, unlinkSync} from 'node:fs'
+import {createHash} from 'node:crypto'
 import {snapshot, shift, date} from './github.mjs'
 
 const projects = [
@@ -143,5 +144,15 @@ function section(from,to,body) {
 section('## Selected projects','[Browse all repositories]',cards.join('\n\n'))
 section('## GitHub activity','## Community',picture('activity',activity,user.html_url+'?tab=overview'))
 section('## Commit history','<h2',picture('commit-history',history,'https://github.com/search?q='+encodeURIComponent(query)+'&type=commits'))
+// Give each hero version its own URL so browsers cannot reuse an older animation.
+const heroContent = files.get(hero)
+const heroHash = createHash('sha256').update(heroContent).digest('hex').slice(0,16)
+const heroName = 'profile-hero-' + heroHash + '.svg'
+files.set('assets/' + heroName, heroContent)
+readme = readme.replace(/(<img src=")[^"]*profile-hero[^"]*(")/,
+  '$1https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/' + heroName + '$2')
 files.set('README.md',readme)
 for (const [path,content] of files) writeFileSync(path,content)
+for (const name of readdirSync('assets')) {
+  if (/^profile-hero-[a-f0-9]{16}\.svg$/.test(name) && name !== heroName) unlinkSync('assets/' + name)
+}

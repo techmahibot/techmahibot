@@ -43,13 +43,13 @@
   <text x="20" y="408" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">HTML</text>
   <rect x="145" y="399" width="89" height="8" rx="3" fill="#ab8bde"/>
   <text x="360" y="408" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">3</text>
-  <text x="20" y="434" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">TypeScript</text>
+  <text x="20" y="434" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">Python</text>
   <rect x="145" y="425" width="59" height="8" rx="3" fill="#ab8bde"/>
   <text x="360" y="434" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">2</text>
   <text x="20" y="460" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">CSS</text>
   <rect x="145" y="451" width="59" height="8" rx="3" fill="#ab8bde"/>
   <text x="360" y="460" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">2</text>
-  <text x="20" y="486" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">Python</text>
+  <text x="20" y="486" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">TypeScript</text>
   <rect x="145" y="477" width="30" height="8" rx="3" fill="#ab8bde"/>
   <text x="360" y="486" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">1</text>
   <text x="20" y="512" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">Shell</text>
