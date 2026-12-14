@@ -34,8 +34,8 @@ const files = new Map()
 function panel(id,w,h,title,body,accent=lavender) {
   files.set('assets/'+id+'.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Consolas, Liberation Mono, monospace">
   <title>${esc(title)}</title>
-  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#291b39"/><stop offset="1" stop-color="#120f1f"/></linearGradient></defs>
-  <rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14" fill="url(#panel)" stroke="${accent}" stroke-opacity=".5"/>
+  <defs><linearGradient id="border" x2="1" y2="1"><stop stop-color="#be92ed"/><stop offset="1" stop-color="#7d63bd"/></linearGradient></defs>
+  <rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14" fill="#100e17" stroke="url(#border)"/>
   ${body.join('\n  ')}
 </svg>\n`)
 }

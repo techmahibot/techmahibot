@@ -2,24 +2,20 @@
   <title id="title">Tools I use</title>
   <desc id="description">Interfaces, APIs and data, AI and delivery. Lists the tools used across the selected projects.</desc>
   <defs>
-    <linearGradient id="panel" x2="1" y2="1">
-      <stop stop-color="#171122"/>
-      <stop offset="1" stop-color="#100e17"/>
-    </linearGradient>
     <linearGradient id="edge" x2="1" y2="1">
-      <stop stop-color="#8e9bb3"/>
-      <stop offset="1" stop-color="#514266"/>
+      <stop stop-color="#be92ed"/>
+      <stop offset="1" stop-color="#7d63bd"/>
     </linearGradient>
     <style>
-      text { font-family: Consolas, "Liberation Mono", monospace; fill: #dce3eb; }
-      .accent { fill: #f1f4f8; }
-      .muted { fill: #bbc6d3; }
+      text { font-family: Consolas, "Liberation Mono", monospace; fill: #ede6f7; }
+      .accent { fill: #d6b2ff; }
+      .muted { fill: #a497b1; }
       .small { font-size: 13px; letter-spacing: .3px; }
       .strong { font-weight: 700; }
       .node { fill: #1f172e; stroke: #694f8c; }
     </style>
   </defs>
-  <rect x="1" y="1" width="378" height="318" rx="12" fill="url(#panel)" stroke="url(#edge)"/>
+  <rect x="1" y="1" width="378" height="318" rx="12" fill="#100e17" stroke="url(#edge)"/>
   <text x="18" y="30" class="accent strong" font-size="18">Interfaces</text>
   <path d="M18 40H362" style="stroke:#5bbaaa;fill:none"/>
   <text x="18" y="62" font-size="14">React · Next.js</text>
