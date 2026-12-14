@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-68773e35ee4723d5.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
+<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-c6db7052ecd14b07.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
 
 <p align="center">
   <a href="#selected-projects">Projects</a> ·
@@ -37,7 +37,7 @@
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 218 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 219 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
 
 ## Community
 
@@ -52,7 +52,7 @@
 
 ## Commit history
 
-<a href="https://github.com/search?q=author%3Atechmahibot%20is%3Apublic%20author-date%3A2026-09-22..2026-12-14&amp;type=commits"><picture><source media="(max-width: 600px)" srcset="assets/commit-history-mobile.svg"><img src="assets/commit-history.svg" width="100%" alt="133 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits."></picture></a>
+<a href="https://github.com/search?q=author%3Atechmahibot%20is%3Apublic%20author-date%3A2026-09-22..2026-12-14&amp;type=commits"><picture><source media="(max-width: 600px)" srcset="assets/commit-history-mobile.svg"><img src="assets/commit-history.svg" width="100%" alt="134 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits."></picture></a>
 
 <h2 align="center">
   <em>“To follow knowledge, like a sinking star,<br>
