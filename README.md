@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-cb5b4b2bb2b6fa11.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
+<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-6ebc341eb78f2a54.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
 
 <p align="center">
 <a href="#selected-projects"><img src="assets/button-nav-projects.svg" height="44" alt="Projects"></a>
@@ -44,7 +44,7 @@
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 224 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 225 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
 
 ## Connect
 
