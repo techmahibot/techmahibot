@@ -37,7 +37,7 @@
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 217 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 218 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
 
 ## Community
 
@@ -52,7 +52,7 @@
 
 ## Commit history
 
-<a href="https://github.com/search?q=author%3Atechmahibot%20is%3Apublic%20author-date%3A2026-09-22..2026-12-14&amp;type=commits"><picture><source media="(max-width: 600px)" srcset="assets/commit-history-mobile.svg"><img src="assets/commit-history.svg" width="100%" alt="131 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits."></picture></a>
+<a href="https://github.com/search?q=author%3Atechmahibot%20is%3Apublic%20author-date%3A2026-09-22..2026-12-14&amp;type=commits"><picture><source media="(max-width: 600px)" srcset="assets/commit-history-mobile.svg"><img src="assets/commit-history.svg" width="100%" alt="132 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits."></picture></a>
 
 <h2 align="center">
   <em>“To follow knowledge, like a sinking star,<br>
