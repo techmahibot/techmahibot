@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-0c46bbfbdb64c5f1.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
+<img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-b5bddb4582be3d17.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie draw over each other inside a lavender frame.">
 
 <p align="center">
 <a href="#selected-projects"><img src="assets/button-nav-projects.svg" height="44" alt="Projects"></a>
