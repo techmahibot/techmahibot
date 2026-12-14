@@ -70,7 +70,7 @@
   </defs>
 
   <rect x="1" y="1" width="1022" height="620" rx="15" fill="#100e17" stroke="url(#border)"/>
-  <text x="30" y="44"><tspan class="accent heading">techmahibot@github</tspan><tspan class="muted">:~$ </tspan><tspan>neofetch</tspan></text>
+  <text x="30" y="44"><tspan class="accent heading">techmahibot@github</tspan><tspan class="muted">:~$ </tspan><tspan>/about_me</tspan></text>
 
   <g transform="translate(599 0)">
     <path d="M42 72H20V94 M383 72H405V94 M20 570V592H42 M405 570V592H383"
