@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="146" viewBox="0 0 380 146" role="img" aria-labelledby="title description">
-  <title id="title">MediBridge</title>
-  <desc id="description">MediBridge, a solo full-stack project. Review PDF lab reports, compare readings and track medicine check-ins. Next.js, FastAPI and PostgreSQL. Open repository.</desc>
-  <defs>
-    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#21162e"/><stop offset="1" stop-color="#111C26"/></linearGradient>
-    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#256B6A"/><stop offset="1" stop-color="#463952"/></linearGradient>
-    <style>
-      text { font-family: Consolas, "Liberation Mono", monospace; fill: #eef2f7; }
-      .secondary { fill: #c0c8d4; }
-    </style>
-  </defs>
-  <rect x="1" y="1" width="378" height="144" rx="12" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
-  <rect x="14" y="21" width="74" height="74" rx="9" fill="#122B32" stroke="#256B6A"/>
-  <g transform="translate(23 30) scale(4)" shape-rendering="crispEdges" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="323" viewBox="0 0 380 323" font-family="Consolas, Liberation Mono, monospace">
+  <title>MediBridge. I built a review screen for lab reports that arrive as PDFs. Compare readings across visits, check units and reference ranges, then jump back to the original page to verify a result. Next.js · FastAPI · PostgreSQL. Open repository.</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#291b39"/><stop offset="1" stop-color="#120f1f"/></linearGradient></defs>
+  <rect x="1" y="1" width="378" height="321" rx="14" fill="url(#panel)" stroke="#65e2cc" stroke-opacity=".5"/>
+  <g transform="translate(7 3) scale(.6)"><svg xmlns="http://www.w3.org/2000/svg" width="144" height="144">
+  <rect x="22" y="24" width="98" height="98" rx="9" fill="#122B32" stroke="#256B6A"/>
+  <g transform="translate(29 31) scale(6)" shape-rendering="crispEdges" aria-hidden="true">
     <path fill="#256B6A" d="M4 2h4v1h-4z M4 3h4v1h-4z M4 4h1v1h-1z M6 4h2v1h-2z M4 5h6v1h-6z M4 6h3v1h-3z M8 6h2v1h-2z M7 7h1v1h-1z M5 8h2v1h-2z M8 8h2v1h-2z M4 9h5v1h-5z M4 10h2v1h-2z M7 10h2v1h-2z M4 11h5v1h-5z"/>
     <path fill="#3DA99E" d="M3 1h6v1h-6z M3 2h1v1h-1z M8 2h2v1h-2z M3 3h1v1h-1z M8 3h1v1h-1z M10 3h1v1h-1z M3 4h1v1h-1z M5 4h1v1h-1z M10 4h1v1h-1z M3 5h1v1h-1z M10 5h1v1h-1z M3 6h1v1h-1z M10 6h1v1h-1z M11 7h1v1h-1z M3 8h1v1h-1z M10 8h1v1h-1z M3 9h1v1h-1z M9 9h1v1h-1z M3 10h1v1h-1z M6 10h1v1h-1z M9 10h1v1h-1z M3 11h1v1h-1z M9 11h1v1h-1z M3 12h7v1h-7z"/>
     <path fill="#C7FFF3" d="M9 3h1v1h-1z M8 4h2v1h-2z M7 6h1v1h-1z M2 7h5v1h-5z M8 7h3v1h-3z M4 8h1v1h-1z M7 8h1v1h-1z"/>
   </g>
-  <path d="M354 17h9v9m0-9-10 10" fill="none" stroke="#b4bfce" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="103" y="42" font-weight="700" font-size="21">MediBridge</text>
-  <text x="103" y="63" class="secondary" font-size="12.5">Review PDF lab reports, compare</text>
-  <text x="103" y="81" class="secondary" font-size="12.5">readings, and track check-ins.</text>
-  <path d="M103 105H364" fill="none" stroke="#4a3c57"/>
-  <rect x="103" y="118" width="7" height="7" rx="1" fill="#65E2CC"/>
-  <text x="116" y="126" class="secondary" font-size="13">Next.js · FastAPI · PostgreSQL</text>
+</svg>
+</g>
+  <text x="92" y="50" font-size="22" fill="#fff" text-anchor="start" font-weight="700">MediBridge</text>
+  <text x="358" y="45" font-size="22" fill="#65e2cc" text-anchor="end" font-weight="400">↗</text>
+  <text x="20" y="106" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">I built a review screen for lab</text>
+  <text x="20" y="128" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">reports that arrive as PDFs. Compare</text>
+  <text x="20" y="150" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">readings across visits, check units</text>
+  <text x="20" y="172" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">and reference ranges, then jump back</text>
+  <text x="20" y="194" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">to the original page to verify a</text>
+  <text x="20" y="216" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">result.</text>
+  <rect x="20" y="240" width="338" height="1" rx="3" fill="#58446b"/>
+  <text x="20" y="267" font-size="14" fill="#65e2cc" text-anchor="start" font-weight="400">Next.js · FastAPI · PostgreSQL</text>
+  <text x="20" y="296" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Latest commit · 2026-12-14</text>
+  <text x="358" y="296" font-size="13" fill="#65e2cc" text-anchor="end" font-weight="400">7ba2a35</text>
 </svg>

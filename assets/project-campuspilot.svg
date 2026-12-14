@@ -1,26 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="147" viewBox="0 0 760 147" role="img" aria-labelledby="title description">
-  <title id="title">CampusPilot AI</title>
-  <desc id="description">CampusPilot AI, a team project. Built authentication, academic tools and the study-task planning workflow. React, Express and Prisma. Open repository.</desc>
-  <defs>
-    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#21162e"/><stop offset="1" stop-color="#182522"/></linearGradient>
-    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#416E4F"/><stop offset="1" stop-color="#463952"/></linearGradient>
-    <style>
-      text { font-family: Consolas, "Liberation Mono", monospace; fill: #eef2f7; }
-      .secondary { fill: #c0c8d4; }
-    </style>
-  </defs>
-  <rect x="1" y="1" width="758" height="145" rx="12" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="257" viewBox="0 0 760 257" font-family="Consolas, Liberation Mono, monospace">
+  <title>CampusPilot AI. I built the academic tools that turn upcoming exams and assignments into a study plan. Students can see tasks alongside their timetable and ask the assistant what to tackle next. React · Express · Prisma. Open repository.</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#291b39"/><stop offset="1" stop-color="#120f1f"/></linearGradient></defs>
+  <rect x="1" y="1" width="758" height="255" rx="14" fill="url(#panel)" stroke="#98e3ac" stroke-opacity=".5"/>
+  <g transform="translate(0 4)"><svg xmlns="http://www.w3.org/2000/svg" width="144" height="144">
   <rect x="22" y="24" width="98" height="98" rx="9" fill="#203428" stroke="#416E4F"/>
   <g transform="translate(29 31) scale(6)" shape-rendering="crispEdges" aria-hidden="true">
     <path fill="#416E4F" d="M3 4h8v1h-8z M3 6h8v1h-8z M3 7h1v1h-1z M6 7h1v1h-1z M9 7h2v1h-2z M3 8h1v1h-1z M6 8h2v1h-2z M9 8h2v1h-2z M3 9h4v1h-4z M8 9h1v1h-1z M10 9h1v1h-1z M3 10h1v1h-1z M6 10h2v1h-2z M10 10h1v1h-1z M3 11h8v1h-8z"/>
     <path fill="#75AC62" d="M2 3h10v1h-10z M2 4h1v1h-1z M11 4h1v1h-1z M2 5h10v1h-10z M2 6h1v1h-1z M11 6h1v1h-1z M2 7h1v1h-1z M11 7h1v1h-1z M2 8h1v1h-1z M11 8h1v1h-1z M2 9h1v1h-1z M11 9h1v1h-1z M2 10h1v1h-1z M11 10h1v1h-1z M2 11h1v1h-1z M11 11h1v1h-1z M2 12h10v1h-10z"/>
     <path fill="#ECFFD5" d="M4 1h2v1h-2z M8 1h2v1h-2z M4 2h2v1h-2z M8 2h2v1h-2z M4 7h2v1h-2z M7 7h2v1h-2z M4 8h2v1h-2z M8 8h1v1h-1z M7 9h1v1h-1z M9 9h1v1h-1z M4 10h2v1h-2z M8 10h2v1h-2z"/>
   </g>
-  <path d="M723 24h9v9m0-9-10 10" fill="none" stroke="#b4bfce" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="143" y="48" font-weight="700" font-size="28">CampusPilot AI</text>
-  <text x="143" y="77" class="secondary" font-size="15">Plan study tasks around assignments and exams in one workspace.</text>
-  <path d="M143 96H737" fill="none" stroke="#4a3c57"/>
-  <rect x="143" y="111" width="7" height="7" rx="1" fill="#B7E78D"/>
-  <text x="156" y="119" class="secondary" font-size="13">React · Express · Prisma</text>
-  <text x="737" y="119" text-anchor="end" class="secondary" font-size="11.5">ACADEMIC PLANNING</text>
+</svg>
+</g>
+  <text x="144" y="50" font-size="28" fill="#fff" text-anchor="start" font-weight="700">CampusPilot AI</text>
+  <text x="738" y="45" font-size="22" fill="#98e3ac" text-anchor="end" font-weight="400">↗</text>
+  <text x="144" y="84" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">I built the academic tools that turn upcoming exams and</text>
+  <text x="144" y="106" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">assignments into a study plan. Students can see tasks</text>
+  <text x="144" y="128" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">alongside their timetable and ask the assistant what to tackle</text>
+  <text x="144" y="150" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">next.</text>
+  <rect x="144" y="174" width="594" height="1" rx="3" fill="#58446b"/>
+  <text x="144" y="201" font-size="14" fill="#98e3ac" text-anchor="start" font-weight="400">React · Express · Prisma</text>
+  <text x="144" y="230" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Latest commit · 2026-12-03</text>
+  <text x="738" y="230" font-size="13" fill="#98e3ac" text-anchor="end" font-weight="400">172b90f</text>
 </svg>

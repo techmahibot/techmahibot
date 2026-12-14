@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="235" viewBox="0 0 760 235" font-family="Consolas, Liberation Mono, monospace">
+  <title>PharmaFlow. A pharmacy dashboard brings stock levels and expiry dates into one view. Add a product, find it in inventory and check alerts to see which items need attention before the next restock. JavaScript · Firestore · Chart.js. Open repository.</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#291b39"/><stop offset="1" stop-color="#120f1f"/></linearGradient></defs>
+  <rect x="1" y="1" width="758" height="233" rx="14" fill="url(#panel)" stroke="#f59ed2" stroke-opacity=".5"/>
+  <g transform="translate(0 4)"><svg xmlns="http://www.w3.org/2000/svg" width="144" height="144">
+  <rect x="22" y="24" width="98" height="98" rx="9" fill="#361f36" stroke="#914974"/>
+  <g transform="translate(29 31) scale(6)" shape-rendering="crispEdges">
+    <path fill="#f59ed2" d="M5 1h4v4h4v4H9v4H5V9H1V5h4z"/>
+    <path fill="#fff1fa" d="M6 2h2v4H2V6h4zM2 6h4v1H2z"/>
+    <path fill="#b35b98" d="M12 5h1v4H9v4H5v-1h3V8h4z"/>
+  </g>
+</svg>
+</g>
+  <text x="144" y="50" font-size="28" fill="#fff" text-anchor="start" font-weight="700">PharmaFlow</text>
+  <text x="738" y="45" font-size="22" fill="#f59ed2" text-anchor="end" font-weight="400">↗</text>
+  <text x="144" y="84" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">A pharmacy dashboard brings stock levels and expiry dates into</text>
+  <text x="144" y="106" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">one view. Add a product, find it in inventory and check alerts</text>
+  <text x="144" y="128" font-size="15" fill="#eee8f8" text-anchor="start" font-weight="400">to see which items need attention before the next restock.</text>
+  <rect x="144" y="152" width="594" height="1" rx="3" fill="#58446b"/>
+  <text x="144" y="179" font-size="14" fill="#f59ed2" text-anchor="start" font-weight="400">JavaScript · Firestore · Chart.js</text>
+  <text x="144" y="208" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Latest commit · 2026-10-14</text>
+  <text x="738" y="208" font-size="13" fill="#f59ed2" text-anchor="end" font-weight="400">2408fd8</text>
+</svg>

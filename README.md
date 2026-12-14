@@ -1,9 +1,4 @@
-<img src="assets/profile-hero.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Barbie and Mahi’s ASCII portrait alternate line by line, one character at a time.">
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
-  <img src="assets/about.svg" width="100%" alt="About Mahi M Singh, B.Tech CSE student at Newton School of Technology in Bengaluru. I like untangling the hard parts until the next click feels obvious. Public GitHub snapshot from 12 December 2026: 177 contributions, 34 active days, 19 owned public repositories and a six-day best streak.">
-</picture>
+<img src="assets/profile-hero.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Profile details and GitHub stats appear on the left. On the right, Mahi’s ASCII portrait and Barbie load inside a lavender frame.">
 
 <p align="center">
   <a href="#selected-projects">Projects</a> ·
@@ -15,21 +10,21 @@
 
 ## Selected projects
 
-<a href="https://github.com/techmahibot/MediBridge"><picture><source media="(max-width: 600px)" srcset="assets/project-medibridge-mobile.svg"><img src="assets/project-medibridge.svg" width="100%" alt="MediBridge, a solo full-stack project. Review PDF lab reports, compare readings and track medicine check-ins. Next.js, FastAPI and PostgreSQL. Open repository."></picture></a>
+<a href="https://github.com/techmahibot/MediBridge"><picture><source media="(max-width: 600px)" srcset="assets/project-medibridge-mobile.svg"><img src="assets/project-medibridge.svg" width="100%" alt="MediBridge. I built a review screen for lab reports that arrive as PDFs. Compare readings across visits, check units and reference ranges, then jump back to the original page to verify a result. Next.js · FastAPI · PostgreSQL. Open repository."></picture></a>
 
-[MediBridge demo](https://medibridge-fawn-three.vercel.app/)
+[MediBridge demo](<https://medibridge-fawn-three.vercel.app/>) · [Latest commit](https://github.com/techmahibot/MediBridge/commit/7ba2a35a88116cb111215855390caabe442ac8a9)
 
-<a href="https://github.com/techmahibot/localmind-ai"><picture><source media="(max-width: 600px)" srcset="assets/project-localmind-mobile.svg"><img src="assets/project-localmind.svg" width="100%" alt="LocalMind AI, a team project. Built streaming chat and document APIs for an offline Ollama chatbot. React, FastAPI and Ollama. Open repository."></picture></a>
+<a href="https://github.com/techmahibot/localmind-ai"><picture><source media="(max-width: 600px)" srcset="assets/project-localmind-mobile.svg"><img src="assets/project-localmind.svg" width="100%" alt="LocalMind AI. One computer runs the model for everyone on the local network. I built the APIs that stream replies and let people ask questions about their files without sending them to a cloud service. React · FastAPI · Ollama. Open repository."></picture></a>
 
-[LocalMind AI demo](https://localmind-ai-three.vercel.app/)
+[LocalMind AI demo](<https://localmind-ai-three.vercel.app/>) · [Latest commit](https://github.com/techmahibot/localmind-ai/commit/312d90aaf39dd98f6998dbb9143b8093bea1a1be)
 
-<a href="https://github.com/techmahibot/AI_Campus_Codex"><picture><source media="(max-width: 600px)" srcset="assets/project-campuspilot-mobile.svg"><img src="assets/project-campuspilot.svg" width="100%" alt="CampusPilot AI, a team project. Built authentication, academic tools and the study-task planning workflow. React, Express and Prisma. Open repository."></picture></a>
+<a href="https://github.com/techmahibot/AI_Campus_Codex"><picture><source media="(max-width: 600px)" srcset="assets/project-campuspilot-mobile.svg"><img src="assets/project-campuspilot.svg" width="100%" alt="CampusPilot AI. I built the academic tools that turn upcoming exams and assignments into a study plan. Students can see tasks alongside their timetable and ask the assistant what to tackle next. React · Express · Prisma. Open repository."></picture></a>
 
-[CampusPilot AI demo](https://ai-campus-codex.vercel.app/)
+[CampusPilot AI demo](<https://ai-campus-codex.vercel.app/>) · [Latest commit](https://github.com/techmahibot/AI_Campus_Codex/commit/172b90f3521488ad904fac1fa7080e2b281865a5)
 
-<a href="https://github.com/techmahibot/Shopify"><picture><source media="(max-width: 600px)" srcset="assets/project-shopkart-mobile.svg"><img src="assets/project-shopkart.svg" width="100%" alt="ShopKart, a full-stack engineering lab project. A searchable catalogue, wishlist, cart and verified Razorpay test checkout. React, Express and MongoDB. Open repository."></picture></a>
+<a href="https://github.com/techmahibot/pharma_flow"><picture><source media="(max-width: 600px)" srcset="assets/project-pharma-mobile.svg"><img src="assets/project-pharma.svg" width="100%" alt="PharmaFlow. A pharmacy dashboard brings stock levels and expiry dates into one view. Add a product, find it in inventory and check alerts to see which items need attention before the next restock. JavaScript · Firestore · Chart.js. Open repository."></picture></a>
 
-[ShopKart test demo](https://shopify-delta-eight.vercel.app/)
+[Latest commit](https://github.com/techmahibot/pharma_flow/commit/2408fd88b72e2a012c0a4b44ec3181f04f3f54d9)
 
 [Browse all repositories](https://github.com/techmahibot?tab=repositories)
 
@@ -42,12 +37,7 @@
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-    <img src="assets/activity.svg" width="100%" alt="GitHub snapshot through 12 December 2026. 177 contributions across 34 active days, with 19 public repositories excluding forks. A chart shows the latest 20 weeks and repository counts by primary language. Open GitHub profile.">
-  </picture>
-</a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-14, 216 contributions across 36 active days in the last year. 19 public repositories excluding forks."></picture></a>
 
 ## Community
 
@@ -62,9 +52,7 @@
 
 ## Commit history
 
-<a href="https://github.com/search?q=author%3Atechmahibot+is%3Apublic+author-date%3A2026-10-01..2026-12-13&amp;type=commits">
-  <img src="assets/commit-history.svg" width="100%" alt="94 public commits across 16 days from October 1 through December 13, 2026. Brighter silver blocks indicate more commits.">
-</a>
+<a href="https://github.com/search?q=author%3Atechmahibot%20is%3Apublic%20author-date%3A2026-09-22..2026-12-14&amp;type=commits"><picture><source media="(max-width: 600px)" srcset="assets/commit-history-mobile.svg"><img src="assets/commit-history.svg" width="100%" alt="131 public commits across 17 days from 2026-09-22 through 2026-12-14. Brighter tiles show more commits."></picture></a>
 
 <h2 align="center">
   <em>“To follow knowledge, like a sinking star,<br>
