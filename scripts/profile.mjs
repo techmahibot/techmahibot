@@ -2,11 +2,21 @@ import {readFileSync, writeFileSync, readdirSync, unlinkSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {mobileHero} from './hero.mjs'
 import {button} from './buttons.mjs'
-import {projectNames, selectedProjects} from './project-card.mjs'
+import {projectCard} from './project-card.mjs'
 import {snapshot, shift, date} from './github.mjs'
 
+const projects = [
+  ['MediBridge', 'medibridge', 'MediBridge', '#65e2cc', 'Next.js · FastAPI · PostgreSQL',
+    'I built a review screen for lab reports that arrive as PDFs. Compare readings across visits, check units and reference ranges, then jump back to the original page to verify a result.'],
+  ['localmind-ai', 'localmind', 'LocalMind AI', '#8fbeff', 'React · FastAPI · Ollama',
+    'One computer runs the model for everyone on the local network. I built the APIs that stream replies and let people ask questions about their files without sending them to a cloud service.'],
+  ['AI_Campus_Codex', 'campuspilot', 'CampusPilot AI', '#98e3ac', 'React · Express · Prisma',
+    'I built the academic tools that turn upcoming exams and assignments into a study plan. Students can see tasks alongside their timetable and ask the assistant what to tackle next.'],
+  ['pharma_flow', 'pharma', 'PharmaFlow', '#f59ed2', 'JavaScript · Firestore · Chart.js',
+    'A pharmacy dashboard brings stock levels and expiry dates into one view. Add a product, find it in inventory and check alerts to see which items need attention before the next restock.']
+]
 const read = path => readFileSync(path, 'utf8').replaceAll('\r\n','\n')
-const data = process.argv[2] ? JSON.parse(read(process.argv[2])) : await snapshot(projectNames)
+const data = process.argv[2] ? JSON.parse(read(process.argv[2])) : await snapshot(projects.map(p => p[0]))
 const {user, repos, days, start, end, commits, query} = data
 const owned = repos.filter(r => !r.fork)
 const total = days.reduce((n,d) => n+d.count,0)
@@ -54,6 +64,17 @@ function wrap(paragraph, limit) {
 function picture(id,alt,href) {
   return `<a href="${esc(href)}"><picture><source media="(max-width: 600px)" srcset="assets/${id}-mobile.svg"><img src="assets/${id}.svg" width="100%" alt="${esc(alt)}"></picture></a>`
 }
+const cards = projects.map(([name,id,title,color,stack,story], projectIndex) => {
+  const repo = data.projects.find(p => p.name === name)
+  const {html_url} = repo
+  const alt = title+'. '+story+' '+stack+'. Open repository.'
+  for (const mobile of [false,true]) {
+    files.set('assets/project-'+id+(mobile?'-mobile':'')+'.svg',
+      projectCard(id,title,stack,projectIndex+1,mobile))
+  }
+  return picture('project-'+id,alt,html_url)+'\n\n**'+title+'** · '+story+'\n\n<br>'
+})
+
 const languages = new Map()
 for (const {language} of owned) {
   if (language) languages.set(language,(languages.get(language) || 0)+1)
@@ -117,7 +138,7 @@ const navigation = [
   ['activity','Activity','#github-activity'], ['connect','Connect','#connect']
 ].map(([id,label,href]) => button(files,'nav-'+id,label,href)).join('\n')
 readme = readme.replace(/<p align="center">[\s\S]*?<\/p>/, '<p align="center">\n'+navigation+'\n</p>')
-section('## Selected projects','## Toolkit',selectedProjects(data.projects)+'\n\n'+
+section('## Selected projects','## Toolkit',cards.join('\n\n')+'\n\n'+
   button(files,'all-repos','All repositories','https://github.com/techmahibot?tab=repositories','github'))
 section('## GitHub activity','## Connect',picture('activity',activity,user.html_url+'?tab=overview'))
 section('## Connect','<h2','<p align="center">\n'+[

@@ -14,33 +14,29 @@ I build React interfaces and Python APIs. Lately, I’ve been exploring how peop
 
 ## Selected projects
 
-### MediBridge
+<a href="https://github.com/techmahibot/MediBridge"><picture><source media="(max-width: 600px)" srcset="assets/project-medibridge-mobile.svg"><img src="assets/project-medibridge.svg" width="100%" alt="MediBridge. I built a review screen for lab reports that arrive as PDFs. Compare readings across visits, check units and reference ranges, then jump back to the original page to verify a result. Next.js · FastAPI · PostgreSQL. Open repository."></picture></a>
 
-Did the reading change, or did the lab switch units? I built a viewer that lets you compare results across visits and check the units and reference ranges against the original PDF.
+**MediBridge** · I built a review screen for lab reports that arrive as PDFs. Compare readings across visits, check units and reference ranges, then jump back to the original page to verify a result.
 
-<a href="https://medibridge-fawn-three.vercel.app/"><img src="https://raw.githubusercontent.com/techmahibot/MediBridge/HEAD/docs/screenshots/report-review.png" width="100%" alt="Open MediBridge’s live demo. Preview of the lab report review screen."></a>
+<br>
 
-<p><a href="https://medibridge-fawn-three.vercel.app/">Try MediBridge</a> · <a href="https://github.com/techmahibot/MediBridge">Source code</a> · Next.js, FastAPI, PostgreSQL</p>
+<a href="https://github.com/techmahibot/localmind-ai"><picture><source media="(max-width: 600px)" srcset="assets/project-localmind-mobile.svg"><img src="assets/project-localmind.svg" width="100%" alt="LocalMind AI. One computer runs the model for everyone on the local network. I built the APIs that stream replies and let people ask questions about their files without sending them to a cloud service. React · FastAPI · Ollama. Open repository."></picture></a>
 
-### LocalMind AI
+**LocalMind AI** · One computer runs the model for everyone on the local network. I built the APIs that stream replies and let people ask questions about their files without sending them to a cloud service.
 
-Our team wanted several people to use one language model over Wi-Fi. I connected FastAPI to Ollama and wrote the endpoints for streaming replies, summarizing files and answering questions about uploaded documents.
+<br>
 
-<p><strong>Local setup</strong><br><code>React clients</code> → <code>FastAPI</code> → <code>Ollama on one computer</code></p>
+<a href="https://github.com/techmahibot/AI_Campus_Codex"><picture><source media="(max-width: 600px)" srcset="assets/project-campuspilot-mobile.svg"><img src="assets/project-campuspilot.svg" width="100%" alt="CampusPilot AI. I built the academic tools that turn upcoming exams and assignments into a study plan. Students can see tasks alongside their timetable and ask the assistant what to tackle next. React · Express · Prisma. Open repository."></picture></a>
 
-<p><a href="https://localmind-ai-three.vercel.app/">Try the hosted demo</a> · <a href="https://github.com/techmahibot/localmind-ai">Source code</a></p>
+**CampusPilot AI** · I built the academic tools that turn upcoming exams and assignments into a study plan. Students can see tasks alongside their timetable and ask the assistant what to tackle next.
 
-### CampusPilot AI
+<br>
 
-I built the study planner that turns assignment deadlines and exam dates into tasks students can fit around their timetable.
+<a href="https://github.com/techmahibot/pharma_flow"><picture><source media="(max-width: 600px)" srcset="assets/project-pharma-mobile.svg"><img src="assets/project-pharma.svg" width="100%" alt="PharmaFlow. A pharmacy dashboard brings stock levels and expiry dates into one view. Add a product, find it in inventory and check alerts to see which items need attention before the next restock. JavaScript · Firestore · Chart.js. Open repository."></picture></a>
 
-<p><a href="https://ai-campus-codex.vercel.app/">Try CampusPilot</a> · <a href="https://github.com/techmahibot/AI_Campus_Codex">Source code</a> · React, Express, Prisma</p>
+**PharmaFlow** · A pharmacy dashboard brings stock levels and expiry dates into one view. Add a product, find it in inventory and check alerts to see which items need attention before the next restock.
 
-### PharmaFlow
-
-The inventory dashboard flags medicines running low or nearing expiry so pharmacy staff can check what to reorder.
-
-<p><a href="https://github.com/techmahibot/pharma_flow">PharmaFlow source code</a> · JavaScript, Firestore, Chart.js</p>
+<br>
 
 <a href="https://github.com/techmahibot?tab=repositories"><img src="assets/button-all-repos.svg" height="44" alt="All repositories"></a>
 
