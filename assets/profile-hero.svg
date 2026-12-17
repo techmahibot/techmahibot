@@ -46,10 +46,11 @@
       .muted { fill: #a497b1; }
       .rule { stroke: #a497b1; }
       .leader { stroke: #a497b1; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: .01 9.65; }
-      .reveal { transform: translateY(-476px); }
+      /* Start on the fully drawn Barbie frame before revealing Mahi. */
+      .reveal { transform: translateY(0); }
       .status { transform: translateY(-480px); }
       @media (prefers-reduced-motion: no-preference) {
-        .reveal { animation: sweep 17.4s -13.4s infinite; }
+        .reveal { animation: sweep 17.4s -4.7s infinite; }
         .status { animation: count 8.7s -4.7s infinite; }
         .cursor { animation: blink 1s steps(1, end) 3; }
       }

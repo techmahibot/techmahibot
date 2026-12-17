@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 700px)" srcset="assets/profile-hero-mobile.svg">
-  <img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-e72cdde3a70f2045.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Google Student Ambassador (2026). Mahi’s ASCII portrait alternates with Barbie alongside her profile and GitHub stats.">
+  <img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-b2da3f56d7deab01.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Google Student Ambassador (2026). Mahi’s ASCII portrait alternates with Barbie alongside her profile and GitHub stats.">
 </picture>
 
 I build React interfaces and Python APIs. Lately, I’ve been exploring how people on the same local network can share a single AI model and ask questions about their own documents.
