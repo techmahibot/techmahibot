@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 700px)" srcset="assets/profile-hero-mobile.svg">
-  <img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-2f8eb956f490f638.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Google Student Ambassador (2026). Mahi’s ASCII portrait alternates with Barbie alongside her profile and GitHub stats.">
+  <img src="https://raw.githubusercontent.com/techmahibot/techmahibot/main/assets/profile-hero-41712e1deebdbe88.svg" width="100%" alt="Mahi Singh (@techmahibot), B.Tech CSE student and frontend developer in Bengaluru. Google Student Ambassador (2026). Mahi’s ASCII portrait alternates with Barbie alongside her profile and GitHub stats.">
 </picture>
 
 I build React interfaces and Python APIs. Lately, I’ve been exploring how people on the same local network can share a single AI model and ask questions about their own documents.
@@ -49,7 +49,7 @@ I build React interfaces and Python APIs. Lately, I’ve been exploring how peop
 
 ## GitHub activity
 
-<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-19, 320 contributions across 40 active days in the last year. 20 public repositories excluding forks."></picture></a>
+<a href="https://github.com/techmahibot?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Through 2026-12-19, 321 contributions across 41 active days in the last year. 20 public repositories excluding forks."></picture></a>
 
 ## Connect
 
