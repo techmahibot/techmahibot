@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Arial, Helvetica, sans-serif">
-  <title>Through 2026-12-19, 321 contributions across 41 active days in the last year. 20 public repositories excluding forks.</title>
+  <title>Through 2026-12-19, 340 contributions across 41 active days in the last year. 20 public repositories excluding forks.</title>
   <defs><linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ebc2ff"/><stop offset=".48" stop-color="#cda5ff"/><stop offset="1" stop-color="#a58aff"/></linearGradient></defs>
   <rect width="760" height="340" rx="12" fill="#121416"/>
   <rect width="5" height="340" fill="url(#accent)"/>
   <text x="20" y="32" font-size="15" fill="#d6b2ff" text-anchor="start" font-weight="700">GITHUB ACTIVITY</text>
   <text x="740" y="32" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">2026-12-19</text>
-  <text x="20" y="77" font-size="28" fill="#eee8f8" text-anchor="start" font-weight="400">321</text>
+  <text x="20" y="77" font-size="28" fill="#eee8f8" text-anchor="start" font-weight="400">340</text>
   <text x="245" y="77" font-size="28" fill="#eee8f8" text-anchor="start" font-weight="400">41</text>
   <text x="485" y="77" font-size="28" fill="#eee8f8" text-anchor="start" font-weight="400">20</text>
   <text x="20" y="99" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Contributions</text>
   <text x="245" y="99" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Active days</text>
   <text x="485" y="99" font-size="13" fill="#c5bbd5" text-anchor="start" font-weight="400">Non-forks</text>
   <text x="20" y="145" font-size="15" fill="#d6b2ff" text-anchor="start" font-weight="400">Last 20 weeks</text>
-  <text x="440" y="145" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">Peak · 144</text>
+  <text x="440" y="145" font-size="13" fill="#c5bbd5" text-anchor="end" font-weight="400">Peak · 163</text>
   <text x="485" y="145" font-size="15" fill="#d6b2ff" text-anchor="start" font-weight="400">Repos by language</text>
   <rect x="20" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <text x="20" y="311" font-size="12" fill="#c5bbd5" text-anchor="start" font-weight="400">08-02</text>
@@ -26,17 +26,17 @@
   <rect x="167" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <rect x="188" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <rect x="209" y="285" width="16" height="1" rx="3" fill="#d6b2ff"/>
-  <rect x="230" y="278" width="16" height="8" rx="3" fill="#d6b2ff"/>
+  <rect x="230" y="279" width="16" height="7" rx="3" fill="#d6b2ff"/>
   <text x="230" y="311" font-size="12" fill="#c5bbd5" text-anchor="start" font-weight="400">10-11</text>
   <rect x="251" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <rect x="272" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <rect x="293" y="286" width="16" height="2" rx="3" fill="#554667"/>
   <rect x="314" y="283" width="16" height="3" rx="3" fill="#d6b2ff"/>
-  <rect x="335" y="263" width="16" height="23" rx="3" fill="#d6b2ff"/>
+  <rect x="335" y="266" width="16" height="20" rx="3" fill="#d6b2ff"/>
   <text x="335" y="311" font-size="12" fill="#c5bbd5" text-anchor="start" font-weight="400">11-15</text>
   <rect x="356" y="285" width="16" height="1" rx="3" fill="#d6b2ff"/>
-  <rect x="377" y="245" width="16" height="41" rx="3" fill="#d6b2ff"/>
-  <rect x="398" y="272" width="16" height="14" rx="3" fill="#d6b2ff"/>
+  <rect x="377" y="250" width="16" height="36" rx="3" fill="#d6b2ff"/>
+  <rect x="398" y="274" width="16" height="12" rx="3" fill="#d6b2ff"/>
   <rect x="419" y="164" width="16" height="122" rx="3" fill="#d6b2ff"/>
   <text x="485" y="175" font-size="13" fill="#eee8f8" text-anchor="start" font-weight="400">JavaScript</text>
   <rect x="610" y="166" width="93" height="8" rx="3" fill="#ab8bde"/>
