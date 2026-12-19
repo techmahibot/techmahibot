@@ -202,7 +202,7 @@
       <text x="439" y="529" class="muted">·</text>
       <text x="457" y="529" class="accent">Contributions:</text>
       <path d="M604.1 527H652.0" class="leader"/>
-      <text x="694" y="529" text-anchor="end">319</text>
+      <text x="694" y="529" text-anchor="end">320</text>
     </g>
     <g>
       <text x="723" y="529" class="muted">·</text>
@@ -214,7 +214,7 @@
       <text x="439" y="552" class="muted">·</text>
       <text x="457" y="552" class="accent">Streak:</text>
       <path d="M536.5 550H662.0" class="leader"/>
-      <text x="694" y="552" text-anchor="end">9d</text>
+      <text x="694" y="552" text-anchor="end">0d</text>
     </g>
     <g>
       <text x="723" y="552" class="muted">·</text>
